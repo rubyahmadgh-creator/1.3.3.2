@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لعبة صوت المد</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- المرحلة الأولى: شاشة البداية -->
+  <section id="start-screen" class="screen">
+    <h1>🎯 هيا نلعب ونتعلم صوت المد</h1>
+    <button id="start-btn" class="start-btn">ابدأ</button>
+  </section>
+
+  <!-- المرحلة الثانية: شاشة الكلمات -->
+  <section id="words-screen" class="screen" hidden>
+    <!-- فيديو فريد أعلى يمين -->
+    <aside class="fareed-video">
+      <video id="fareedVideo"
+        src="https://raw.githubusercontent.com/rubyahmadgh-creator/charecter-faried/main/fareed%20speek%202.mp4"
+        playsinline muted></video>
+    </aside>
+
+    <!-- الكلمات -->
+    <div class="words">
+      <div class="word">فول</div>
+      <div class="word">نار</div>
+      <div class="word">قرد</div>
+      <div class="word">بارد</div>
+      <div class="word">مستشفى</div>
+    </div>
+  </section>
+
+  <!-- المرحلة الثالثة: شاشة التحفيز -->
+  <section id="reward-screen" class="screen" hidden>
+    <video id="fareedReward"
+      src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/fareed%20clab.mp4"
+      playsinline muted></video>
+    <audio id="clapAudio"
+      src="https://raw.githubusercontent.com/rubyahmadgh-creator/naqes/main/clab.mp3"></audio>
+    <div class="stars" id="stars"></div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>

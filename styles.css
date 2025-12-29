@@ -1,0 +1,97 @@
+body {
+  font-family: "Comic Sans MS", Tahoma, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ff9ff3, #feca57, #1dd1a1, #54a0ff);
+  min-height: 100vh;
+  margin: 0;
+}
+
+.screen {
+  display: none;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.screen[hidden] { display: none; }
+.screen:not([hidden]) { display: flex; }
+
+/* زر البداية */
+.start-btn {
+  font-size: 2rem;
+  padding: 1rem 3rem;
+  border: none;
+  border-radius: 999px;
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(135deg, #ff6b6b, #feca57, #1dd1a1, #54a0ff);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* الكلمات */
+.words {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 100px;
+}
+.word {
+  font-size: 3rem;
+  padding: 30px 40px;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.2s;
+}
+.word.correct::after {
+  content: "";
+  position: absolute;
+  top: -15px; left: -15px;
+  right: -15px; bottom: -15px;
+  border: 6px solid red;
+  border-radius: 50%;
+}
+.word:hover { transform: scale(1.1); }
+
+/* فيديو فريد */
+.fareed-video {
+  position: fixed;
+  right: 1rem;
+  top: 1rem;
+  width: 180px;
+}
+.fareed-video video {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* شاشة التحفيز */
+.reward-screen video {
+  width: 400px;
+  border-radius: 16px;
+}
+.stars {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+.star {
+  position: absolute;
+  width: 20px; height: 20px;
+  background: yellow;
+  border-radius: 50%;
+  animation: fall 3s linear forwards;
+}
+@keyframes fall {
+  to { transform: translateY(100vh); opacity: 0; }
+}
